@@ -10,6 +10,7 @@ Unlike scientific articles, newspapers and word of mouth, that provide limited i
 
 ### Product Perspective 
 
+THe product consists of a Web App, written in django, that uses 
 ### Product Functions
 
 
