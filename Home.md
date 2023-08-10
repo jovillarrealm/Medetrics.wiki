@@ -1,6 +1,7 @@
 # **Introduction & Scope**
 Service for general public, researchers, epidemiologists who must prevent and respond to public health crisis. It is called Medetrics and is a web app that prevent and inform spread of diseases through graphic data.
 Unlike scientific articles, newspapers and word of mouth, that provide limited information, our service uses diseases georeferenced information provide through user self-reports and provide analytics.
+![Diagrama de dominio](https://github.com/jovillarrealm/clase-p1-medtrics/assets/88699002/3b1d055f-9956-4fbc-8174-e7d5596108ea)
 
 ## **Product Overview**
 
