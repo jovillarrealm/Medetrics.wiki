@@ -52,7 +52,7 @@ Users fall into 2 main categories, healthcare workers and people from the genera
 
 #### **1.3.4 Limitations**
 
-- The size of datasets may be big enough to have useful analytics derived from them.
+- The size of datasets may not be big enough to have useful analytics derived from them.
 
 - User reliability as a liability.
 
