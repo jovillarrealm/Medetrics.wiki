@@ -15,31 +15,31 @@ Unlike scientific articles, newspapers and word of mouth that provide limited in
 
 The product consists of a Web App that provides rich visualizations of epidemiologic data from a database that stores previous information and reports made by users. This recollected data will be visually represented using different methods as they can be diagrams, maps, metrics, *etc.*. These users will need to login to make sure the data they provide is veridic. The goal is to prevent and foresee the spread of a disease and allow quick responses from the healthcare sector.
 
--**System Interfaces:** the product interfaces will provide analytic and up to date information about the location and spread of a disease, the information might be provide by real diagnosed patients.
+- **System Interfaces:** the product interfaces will provide analytic and up to date information about the location and spread of a disease, the information might be provide by real diagnosed patients.
 
--**User Interfaces:** The web client will provide the user with rich visualizations based on the data provided by the system, which will allow easy monitoring of several diseases in an efficient manner.
+- **User Interfaces:** The web client will provide the user with rich visualizations based on the data provided by the system, which will allow easy monitoring of several diseases in an efficient manner.
 
--**Hardware Interfaces:** The product relies on hardware components such as servers to host the app and databases to store information and user authentication data.
+- **Hardware Interfaces:** The product relies on hardware components such as servers to host the app and databases to store information and user authentication data.
 
--**Software Interfaces:** The product interacts with public databases and an external API to the map view of the disease.
+- **Software Interfaces:** The product interacts with public databases and an external API to the map view of the disease.
 
--**Communications Interfaces:** The system must communicate with the reports made by users and retrieve them from a database.
+- **Communications Interfaces:** The system must communicate with the reports made by users and retrieve them from a database.
 
--**Memory:** The system will make use of a NoSQL database for complex queries required for analytics. As well as a database for storing user authentication data.
+- **Memory:** The system will make use of a NoSQL database for complex queries required for analytics. As well as a database for storing user authentication data.
 
--**Operations:** The system must perform analytics based on data retrieved from user reports and external databases for visualization.
+- **Operations:** The system must perform analytics based on data retrieved from user reports and external databases for visualization.
 
--**Site Adaptation Requirements:** Interoperability with external databases will require further accommodations for parsing and processing their information. Disease-specific behavior may require feedback from medical professionals in order to ensure relevance of the information and analytics performed. The system should adapt to these circumstances with minimal changes to the architecture.
+- **Site Adaptation Requirements:** Interoperability with external databases will require further accommodations for parsing and processing their information. Disease-specific behavior may require feedback from medical professionals in order to ensure relevance of the information and analytics performed. The system should adapt to these circumstances with minimal changes to the architecture.
 
 #### **1.3.2 Product Functions**
 
--**User authentication:** the user will be able to authenticate in order to be able to make reports.
+- **User authentication:** the user will be able to authenticate in order to be able to make reports.
 
--**User reports:** the user will be able to fill a form in which they report diagnoses made by healthcare professionals.
+- **User reports:** the user will be able to fill a form in which they report diagnoses made by healthcare professionals.
 
--**Access to disease information:** the user will be able to view information on the diseases that are active in the city of medellin at any time they require it without the need to register in advance.
+- **Access to disease information:** the user will be able to view information on the diseases that are active in the city of medellin at any time they require it without the need to register in advance.
 
--**Visualization of statistics:** users will be able to see graphics designed with descriptive analytics of the diseases registered on the Web App.
+- **Visualization of statistics:** users will be able to see graphics designed with descriptive analytics of the diseases registered on the Web App.
 
 ##### Constraints
 
@@ -73,7 +73,7 @@ Users fall into 2 main categories, healthcare workers and people from the genera
 
 - OLAP: On-Line Analytical Processing is a technology used for complex queries without affecting performance.
 
--DB: Database.
+- DB: Database.
 
 ## **2. References**
 
@@ -171,7 +171,7 @@ Users fall into 2 main categories, healthcare workers and people from the genera
 
 - Disease: It will be used in some analyses, it is almost as frequent as Report.
 
--Symptoms: Used to be informative to the user, low to medium frequency..
+- Symptoms: Used to be informative to the user, low to medium frequency..
 
 #### Accessing capabilities
 
