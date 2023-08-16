@@ -1,5 +1,3 @@
-# **Entrega 1**
-
 ## **1. Introduction**
 
 ### **1.1 Purpose**
@@ -10,7 +8,6 @@ Help people save people from diseases.
 
 Service for the general public, researchers, epidemiologists who must prevent and respond to public health crises. It is called Medetrics and is a Web App that prevents and informs the spread of diseases through graphic data.
 Unlike scientific articles, newspapers and word of mouth that provide limited information, our service uses georeferenced information through user self-reports and provides analytics.
-![Diagrama de dominio](https://github.com/jovillarrealm/clase-p1-medtrics/assets/88699002/3b1d055f-9956-4fbc-8174-e7d5596108ea)
 
 ### **1.3 Product Overview**
 
@@ -18,33 +15,28 @@ Unlike scientific articles, newspapers and word of mouth that provide limited in
 
 The product consists of a Web App that provides rich visualizations of epidemiologic data from a database that stores previous information and reports made by users. This recollected data will be visually represented using different methods as they can be diagrams, maps, metrics, *etc.*. These users will need to login to make sure the data they provide is veridic. The goal is to prevent and foresee the spread of a disease and allow quick responses from the healthcare sector.
 
--**System Interfaces:** the product interfaces will provide analytic and up to date information about the location and spread of a disease, the information might be provide by real diagnosed patients.
-
+-**System Interfaces:** the product interfaces will provide analytic and up to date information about the location and spread of a disease, the information might be provide by real diagnosed patients
 -**User Interfaces:** The web client will provide the user with rich visualizations based on the data provided by the system, which will allow easy monitoring of several diseases in an efficient manner.
-
 -**Hardware Interfaces:** The product relies on hardware components such as servers to host the app and databases to store information and user authentication data.
-
 -**Software Interfaces:** The product interacts with public databases and an external API to the map view of the disease.
-
 -**Communications Interfaces:** The system must communicate with the reports made by users and retrieve them from a database.
-
 -**Memory:** The system will make use of a NoSQL database for complex queries required for analytics. As well as a database for storing user authentication data.
-
 -**Operations:** The system must perform analytics based on data retrieved from user reports and external databases for visualization.
-
 -**Site Adaptation Requirements:** Interoperability with external databases will require further accommodations for parsing and processing their information. Disease-specific behavior may require feedback from medical professionals in order to ensure relevance of the information and analytics performed. The system should adapt to these circumstances with minimal changes to the architecture.
 
 #### **1.3.2 Product Functions**
 
 -**User authentication:** the user will be able to authenticate in order to be able to make reports.
-
 -**User reports:** the user will be able to fill a form in which they report diagnoses made by healthcare professionals.
-
 -**Access to disease information:** the user will be able to view information on the diseases that are active in the city of medellin at any time they require it without the need to register in advance.
-
 -**Visualization of statistics:** users will be able to see graphics designed with descriptive analytics of the diseases registered on the Web App.
 
-##### **Constraints**
+##### Constraints
+
+- Statistics need a minimum number of reports for descriptive analytics charts.
+- User registration for accurate information and data reliability.
+- Personal data treatment policy to protect identity and provide peace of mind to the user who generates the report.
+- The location of diseases on the map will be more generic, to provide users with the assurance that their home address will not be leaked.
 
 #### **1.3.3 User characteristics**
 
@@ -52,38 +44,29 @@ Users fall into 2 main categories, healthcare workers and people from the genera
 
 #### **1.3.4 Limitations**
 
-- The size of datasets may not be big enough to have useful analytics derived from them.
-
-- User reliability as a liability.
-
+- The size of datasets may be big enough to have useful analytics derived from them
+- User reliability as a liability
 - Data policy for user data, including sensitive information.
-
 - Partnerships with healthcare providers may also be viable, for databanks and data acquisition assignments.
 
 #### **1.3.5 Definitions**
 
-**TODO: Must be in alphabetical order**
-
 - API: Application Programming Interface. APIs allow applications to share data and functionality, without having to understand the internal code of third parties.
-
 - NoSQL: a database that uses a query language different from the Structured Query Language.
-
-- OLAP: On-Line Analytical Processing is a technology used for complex queries without affecting performance.
-
-- DB: Database.
+- OLAP: On-Line Analytical Processing is a technology used for complex queries without affecting performance
+-DB: Database.
 
 ## **2. References**
-
-**TODO: get some**
 
 ## **3. Specific requirements**
 
 ### **3.1 External Interfaces**
 
-The system must interact as a web app, so it must support a view optimized for desktop and may support optimized for mobile.
-The system may interact with external databases, so it must learn to connect, parse, and store data from
+- The system must interact as a web app with client devices, therefore it must support an optimized view for desktop and may support a view optimized for mobile.
 
-### **3.2 Functions**
+- The system may interact with external databases, so it must learn to connect, parse, and store data from them, if they contain georeferenced data, it must learn to parse them.
+
+## **3.2 Functions**
 
 1. A user must be able to be registered in the system. The user may specify if they are a patient or healthcare worker.👌
 
@@ -127,43 +110,63 @@ The system may interact with external databases, so it must learn to connect, pa
 
 21. The system may allow users with custom analytics that allow powerful epidemiology research on real word data.
 
-### **3.3 Usability requirements**
+## **3.3 Usability requirements**
 
-### **3.4 Performance requirements**
+- The process of making a report must be easy and detailed.
 
-### **3.5 Logical database requirements**
+- The overall experience for a first-time user must be able to easily navigate through the system using a consistent and intuitive navigation structure.
 
-Types of information:
+- Login and Authentication process should be detailed enough to be considered reliable, this will in turn ensure that reports coming from these users can also be considered effective.
 
-- User → (Name, last name, birthdate, email, password, ID, role, role information)
+- The knowledge that will be provided through the analytics of the system should be easy to digest for the general user.
 
-- Report → (Disease name, categories, description, diagnosed by, coordinates, address, code, rating).
+- The knowledge that will be provided through the analytics of the system should be detailed enough for a healthcare worker.
+
+- The knowledge that will be provided through the analytics of the system should be comprehensive enough to be considered useful.
+
+-The system must have a consistent visual style, using a color palette, fonts and styles.
+
+## **3.4 Performance requirements**
+
+- The data that will be used in analytics of the system should be kept up to date in a database that is performant enough to keep it near real time.
+
+- The system should be able to support at least 100 concurrent users.
+
+- The system must be available 24 hours the 7 days of the week.
+
+- Server response time should be under 6 seconds.
+
+- The database should be able to handle 100 requests of queries that may span more than 5,000 records.
+
+## **3.5 Logical database requirements**
 
 Frequency of use:
 
-- User → it will be used each time the user authenticates, and each time they make a report.
-
-- Report→ It's going to be used each time a new query is created by user, deleted by the user or automatically, or used in an analytics query.
+- User: slightly frequently, since it will be used each time the user authenticates, and each time they make a report.
+- Healthcare worker: it is expected to be used less times than the User information, expected only for initial authentication.
+- Report: It's going to be used each time a new query is run for all analytics, or a user wants to check past reports.
+- Location: used in most analytics, and it may be used while checking past reports, it is used less frequently than Report.
+- Disease: It will be used in some analyses, it is almost as frequent as Report.
+-Symptoms: Used to be informative to the user, low to medium frequency..
 Accessing capabilities:
-
-- User  → Its available to the registered user to edit and delete anytime and for the administrator to see and delete any time.
-
-- Report→  Its available for the creator user to edit, available to see for all users, the system may delete automatically.
-Data entities and relationships:
-
-- A single user may make several reports, a report can only belong to a single user???????????.
+- User: It's available to the registered user to edit and delete anytime and for the administrator to see and delete any time.
+- Report:  It's available for the creator user to edit, available to see for all users, the system may delete automatically.
 Integrity Constraints:
-*TODO*
-- ‘email’ needs to be with a domain
-- ‘Price’ Can’t be negative values
-- ‘Categories’ Must be predefined
-- ‘Password’ Has to be unique and combination of letters and numbers
+- User.email needs to include a domain.
+- User.Password must include letters and numbers.
+- All fields of type Int must be non-negative.
+- No fields are optional.
+- All fields that contain ID must be unique.
 Data retention requirements
+- A report must be deleted after 5 times its Diseaseprognosis.
+- A user should be able to manually delete their information.
 
-### **3.6 Design constraints**
+## **3.6 Design constraints**
 
-## **4. Video**
+The system must use the Python programming language and the Django framework.
 
-## **5. Project management**
+# **4. Video**
 
-Ver [aquí.](https://github.com/jovillarrealm/clase-p1-medtrics/wiki/Reuniones)
+# **5. Project management**
+
+Ver [aquí.]()
