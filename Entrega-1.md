@@ -10,7 +10,7 @@ Service for the general public, researchers, epidemiologists who must prevent an
 Unlike scientific articles, newspapers and word of mouth that provide limited information, our service uses georeferenced information through user self-reports and provides analytics. For ease, most of the effort will be surrounding and aquiring data for the city of Medellín, although the system couldbe easily expanded with further data.
 
 ### **1.3 Product Overview**
-![imagen](https://github.com/jovillarrealm/Medetrics/assets/88699002/b7dffc53-86de-42bb-a467-76825c6d8220)
+![imagen](https://github.com/jovillarrealm/Medetrics/assets/88699002/fae8f6b4-34ce-4fb9-b462-efcd094da071)
 
 #### **1.3.1 Product Perspective**
 
