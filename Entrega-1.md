@@ -80,6 +80,8 @@ Users fall into 2 main categories, healthcare workers and people from the genera
 
 As a guideline for handling analytics querys, "[The Epidemiologist R Handbook](https://epirhandbook.com/en/index.html)" will be used.
 
+
+
 ## **3. Specific requirements**
 
 ### **3.1 External Interfaces**
