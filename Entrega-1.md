@@ -10,6 +10,7 @@ Service for the general public, researchers, epidemiologists who must prevent an
 Unlike scientific articles, newspapers and word of mouth that provide limited information, our service uses georeferenced information through user self-reports and provides analytics.
 
 ### **1.3 Product Overview**
+![imagen](https://github.com/jovillarrealm/Medetrics/assets/88699002/b7dffc53-86de-42bb-a467-76825c6d8220)
 
 #### **1.3.1 Product Perspective**
 
@@ -158,6 +159,8 @@ Users fall into 2 main categories, healthcare workers and people from the genera
 - The database should be able to handle 100 requests of queries that may span more than 5,000 records.
 
 ### **3.5 Logical database requirements**
+![imagen](https://github.com/jovillarrealm/Medetrics/assets/88699002/2a7bef68-4c10-4f22-a3a2-1ed13fd4347c)
+
 
 #### Frequency of use
 
@@ -203,6 +206,8 @@ The system must use the Python programming language and the Django framework.
 
 ## **4. Video**
 
+Ver [aquí](https://www.youtube.com/watch?v=jnXTACLziXE&ab_channel=FelipeMart%C3%ADnez)
+
 ## **5. Project management**
 
-Ver [aquí.]()
+Ver [aquí.](https://github.com/jovillarrealm/Medetrics/wiki/Reuniones)
