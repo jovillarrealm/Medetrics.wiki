@@ -1,32 +1,95 @@
+## Felipe Martinez Cortes
+
 ### Week 2
-
-#### Team effort
-
- - [ ] Product Vision
- - [ ] Domain Diagram
- - [ ] Github Repo
-
-
-#### 
-
-
+What am I going to do this week?
+I am going to form a work team and present a project idea based on the product vision in order to initiate the project development.
+Are there any obstacles in the way ?
+The obstacle that could arise is that we have three great ideas for a potential project.
+ 
 ### Week 3
-
-#### Team effort
-
- - [ ] Requirements 
- - [ ] Wiki creation
- - [ ] Django exploration 
+What did I do last week?
+With the help of the 'Product vision,' we choose an idea and develop the requirements table.
+What am I going to do this week?
+With the assistance of my team, we will create the domain diagram and also research which requirements we can use for the project.
+Are there any obstacles in the way ?
+The problem I identify is finding data sources about diseases.
 
 ### Week 4
+What did I do last week?
+We created the domain diagram and analyzed what we could use for the product.
+What am I going to do this week?
+I'm going to create a GitHub 'backlog' to distribute tasks and maintain a clearer and more organized record. Additionally, I will work on the video script and advance the delivery.
+Are there any obstacles in the way ?
+We identified that we need to find a way to ensure that the data provided by users is reliable.
 
-#### Team effort
+### Week 5
+What did I do last week?
+I created a GitHub 'backlog', with the help of my colleagues, we assigned tasks for the delivery and I completed the video dialogue.
+What am I going to do this week?
+I'm going to edit the video, work on the speech, and assist with whatever is left for the wiki.
+Are there any obstacles in the way ?
+At the moment, no.
 
- - [ ] Pitch
+## Katherine Benjumea Ortiz 
 
-#### Felipe
- - [ ] Video
-#### Jorge
- - [ ] Wiki
-#### Katherine
- - [ ] Impletacion
+### Week 2
+What am I going to do this week?
+R/ This week I am going to present the project´s idea to be carried out and I am going to generate the vision of the product. 
+Are there any obstacles in the way ?
+The problem this week was being able to choose  the best idea among several that had been raised.
+
+### Week 3
+What did I do last week?
+Last week I defined the project idea with my team, I made the product vision board and the requirements table.
+What am I going to do this week?
+This week I am going to carry out with my team the domain model of the project.
+Are there any obstacles in the way ?
+I didn’t find any obstacles this week. 
+
+### Week 4
+What did I do last week?
+Last week I made the domain model of the project with my team and we assigned tasks for the development of the Wiki. I also started on the solution of delivery 1.
+What am I going to do this week?
+This week I am going to make the high level diagram and to continue developing delivery 1, I am going to start the search for databases that can be connected to our project.
+Are there any obstacles in the way?
+It was very difficult to find open databases with the necessary information.
+
+### Week 5
+What did I do last week?
+Last week I did a database search for the project, I did the domain model with my team and we continue to develop delivery 1. 
+What am I going to do this week?
+This week I am going to record the video for the pitch. Together with my team we are going to finish delivery 1 and assign tasks for the implementation of the website. I am also going to present the project in the classroom.
+Are there any obstacles in the way?
+
+
+## Jorge Alfredo Villarreal Márquez
+
+### Week 2
+What am I going to do this week?
+Participate in the Product Vision, Overview, and Requirements table.
+Are there any obstacles in the way ?
+There must be a choice between project ideas.
+
+### Week 3
+What did I do last week?
+Vote on choice of project and develop aforementioned week activities.
+What am I going to do this week?
+Domain Diagram, begin First Deliverable, begin implementation.
+Are there any obstacles in the way ?
+implementation depends on a more concrete idea of the project; perhaps presets and premade templates could provide style and higher speed of development.
+
+
+### Week 4
+What did I do last week?
+Domain Diagram, advance first deliverable, evaluate implementation
+What am I going to do this week?
+High Level Diagram, continue First Deliverable, record video, practice pitch, continue implementation.
+Are there any obstacles in the way ?
+implementation and django “starter styles” may not be suitable to the size of the project. 
+
+### Week 5
+What did I do last week?
+Django preset was deemed not suitable, recorded video for pitch
+First Deliverable had advances, What am I going to do this week?
+Finish first deliverable, restarting implementation.
+Are there any obstacles in the way ?
