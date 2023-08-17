@@ -7,7 +7,7 @@ Help people save people from diseases.
 ### **1.2 Scope**
 
 Service for the general public, researchers, epidemiologists who must prevent and respond to public health crises. It is called Medetrics and is a Web App that prevents and informs the spread of diseases through graphic data.
-Unlike scientific articles, newspapers and word of mouth that provide limited information, our service uses georeferenced information through user self-reports and provides analytics.
+Unlike scientific articles, newspapers and word of mouth that provide limited information, our service uses georeferenced information through user self-reports and provides analytics. For ease, most of the effort will be surrounding and aquiring data for the city of Medellín, although the system couldbe easily expanded with further data.
 
 ### **1.3 Product Overview**
 ![imagen](https://github.com/jovillarrealm/Medetrics/assets/88699002/b7dffc53-86de-42bb-a467-76825c6d8220)
