@@ -206,8 +206,8 @@ The system must use the Python programming language and the Django framework.
 
 ## **4. Video**
 
-Ver [aquí](https://www.youtube.com/watch?v=jnXTACLziXE&ab_channel=FelipeMart%C3%ADnez)
-
+Ver [![aquí]](https://www.youtube.com/watch?v=jnXTACLziXE&ab_channel=FelipeMart%C3%ADnez)
+[![](https://img.youtube.com/vi/VID/0.jpg)]
 ## **5. Project management**
 
 Ver [aquí.](https://github.com/jovillarrealm/Medetrics/wiki/Reuniones)
