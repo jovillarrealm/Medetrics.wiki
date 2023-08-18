@@ -215,4 +215,4 @@ Ver [aquí](https://www.youtube.com/watch?v=liEOYuEmkqY&ab_channel=FelipeMart%C3
 
 ## **5. Project management**
 
-Ver [aquí.](https://github.com/jovillarrealm/Medetrics/wiki/Reuniones)
+Ver tracking semana a semana por miembro [aquí](https://github.com/jovillarrealm/Medetrics/wiki/Reuniones), y el sitio del proyecto [aquí](https://github.com/users/jovillarrealm/projects/1).
