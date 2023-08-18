@@ -211,7 +211,7 @@ The system must use the Python programming language and the Django framework.
 
 ## **4. Video**
 
-Ver [aquí](https://www.youtube.com/watch?v=jnXTACLziXE&ab_channel=FelipeMart%C3%ADnez)
+Ver [aquí](https://www.youtube.com/watch?v=liEOYuEmkqY&ab_channel=FelipeMart%C3%ADnez)
 
 ## **5. Project management**
 
