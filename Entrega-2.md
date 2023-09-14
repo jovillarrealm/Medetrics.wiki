@@ -7,7 +7,8 @@
 ![image](https://github.com/jovillarrealm/Medetrics/assets/74745343/981d2dd6-629a-4396-8fc0-2144a6b093af)
 
 ### **1.3. Data Model**
-![image](https://github.com/jovillarrealm/Medetrics/assets/74745343/a8fb0539-0450-4425-a59e-fc92f6cc6984)
+![imagen](https://github.com/jovillarrealm/Medetrics/assets/88699002/f6eb2451-7953-4994-b543-b7aa026033c6)
+
 
 ## **2. Mockups**
 
