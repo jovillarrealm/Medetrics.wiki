@@ -108,3 +108,20 @@ Django preset was deemed not suitable, recorded video for pitch
 First Deliverable had advances, What am I going to do this week?
 Finish first deliverable, restarting implementation.
 Are there any obstacles in the way ?
+
+
+### Week 6
+What did I do last week?
+Started from the bottom. Now, we are here, with Django.
+First Deliverable had advances, What am I going to do this week?
+Attempted match between Django ORM and MongoDB.
+Are there any obstacles in the way ?
+Django and MongoDB.
+
+### Week 7
+What did I do last week?
+Djongo Spike
+First Deliverable had advances, What am I going to do this week?
+Attempted match between Django ORM and MongoDB.
+Are there any obstacles in the way ?
+Django ORM and MongoDB, for being having an opinionated framework be oriented towards SQL databases.
