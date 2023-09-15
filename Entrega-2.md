@@ -35,7 +35,7 @@
 
 A continuación están las librerías de python, que ya debe estar instalado y se pueden aislar en un .venv con el siguiente
 ### requirements.txt
-```toml
+```yaml
 asgiref==3.7.2
 Django==4.2.5
 dnspython==2.4.2
