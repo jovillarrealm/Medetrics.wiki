@@ -47,6 +47,6 @@ tzdata==2023.3
 y basta con correr desde el directorio principal `python manage.py runserver` en windows o `python3 manage.py runserver` en ubuntu.
 
 ## **4. Video**
-
+https://youtu.be/2NQli4Qzxck
 ## **5. Project management**
 Ver tracking semana a semana por miembro [aquí](https://github.com/jovillarrealm/Medetrics/wiki/Reuniones), y el sitio del proyecto [aquí](https://github.com/users/jovillarrealm/projects/1).
