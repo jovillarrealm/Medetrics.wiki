@@ -49,3 +49,4 @@ y basta con correr desde el directorio principal `python manage.py runserver` en
 ## **4. Video**
 
 ## **5. Project management**
+Ver tracking semana a semana por miembro [aquí](https://github.com/jovillarrealm/Medetrics/wiki/Reuniones), y el sitio del proyecto [aquí](https://github.com/users/jovillarrealm/projects/1).
