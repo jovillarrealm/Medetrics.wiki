@@ -89,9 +89,9 @@ little use of the required technologies
 What did I do last week?
 Last week we started developing the wiki for delivery 2, we developed the required diagrams as a team.
 What am I going to do this week?
-This week I will continue with the implementation of the visualization interface and I will look for more information on how the database works
+This week we are going to finish delivery 2, I am going to record the video that needs to be attached to the delivery and I am going to start the start and registration interfaces.
 Are there any obstacles in the way?
-
+little time, a lot of work
 
 ## Jorge Alfredo Villarreal Márquez
 
