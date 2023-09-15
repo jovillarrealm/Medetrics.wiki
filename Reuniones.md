@@ -85,6 +85,13 @@ This week I will continue with the implementation of the visualization interface
 Are there any obstacles in the way?
 little use of the required technologies
 
+### Week 9
+What did I do last week?
+Last week we started developing the wiki for delivery 2, we developed the required diagrams as a team.
+What am I going to do this week?
+This week I will continue with the implementation of the visualization interface and I will look for more information on how the database works
+Are there any obstacles in the way?
+
 
 ## Jorge Alfredo Villarreal Márquez
 
