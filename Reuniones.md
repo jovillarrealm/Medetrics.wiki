@@ -61,6 +61,21 @@ What am I going to do this week?
 This week I am going to record the video for the pitch. Together with my team we are going to finish delivery 1 and assign tasks for the implementation of the website. I am also going to present the project in the classroom.
 Are there any obstacles in the way?
 
+### Week 6
+What did I do last week?
+Last week we completed delivery 1 as a team and assigned the various tasks to implement for delivery 2.
+What am I going to do this week?
+This week I am going to start looking for information for the database connection.
+Are there any obstacles in the way?
+At the moment, no.
+
+### Week 7
+What did I do last week?
+Last week I began searching for information to focus the ideas a little more and begin the implementation of the platform.
+What am I going to do this week?
+This week I am going to start implementing the interface that was assigned to me.
+Are there any obstacles in the way?
+little use of the required technologies
 
 ## Jorge Alfredo Villarreal Márquez
 
