@@ -96,48 +96,125 @@ little time, a lot of work
 ## Jorge Alfredo Villarreal Márquez
 
 ### Week 2
+
 What am I going to do this week?
+
 Participate in the Product Vision, Overview, and Requirements table.
+
 Are there any obstacles in the way ?
+
 There must be a choice between project ideas.
 
 ### Week 3
+
 What did I do last week?
+
 Vote on choice of project and develop aforementioned week activities.
+
 What am I going to do this week?
+
 Domain Diagram, begin First Deliverable, begin implementation.
+
 Are there any obstacles in the way ?
+
 implementation depends on a more concrete idea of the project; perhaps presets and premade templates could provide style and higher speed of development.
 
 
 ### Week 4
 What did I do last week?
+
 Domain Diagram, advance first deliverable, evaluate implementation
+
 What am I going to do this week?
+
 High Level Diagram, continue First Deliverable, record video, practice pitch, continue implementation.
+
 Are there any obstacles in the way ?
+
 implementation and django “starter styles” may not be suitable to the size of the project. 
 
 ### Week 5
+
 What did I do last week?
+
 Django preset was deemed not suitable, recorded video for pitch
-First Deliverable had advances, What am I going to do this week?
+
+First Deliverable had advances.
+
+What am I going to do this week?
+
 Finish first deliverable, restarting implementation.
+
 Are there any obstacles in the way ?
 
 
 ### Week 6
 What did I do last week?
-Started from the bottom. Now, we are here, with Django.
-First Deliverable had advances, What am I going to do this week?
-Attempted match between Django ORM and MongoDB.
+
+Started from the bottom. Now, we are here, with Django and we are goind to have tu pull ourselves by our Bootstraps to continue this project.
+Pun intended.
+
+What am I going to do this week?
+
+Attempted match between Django and MongoDB.
+
 Are there any obstacles in the way ?
+
 Django and MongoDB.
 
 ### Week 7
+
 What did I do last week?
+
 Djongo Spike
+
 First Deliverable had advances, What am I going to do this week?
+
 Attempted match between Django ORM and MongoDB.
+
 Are there any obstacles in the way ?
-Django ORM and MongoDB, for being having an opinionated framework be oriented towards SQL databases.
+
+Django ORM, for being having an opinionated framework be oriented towards SQL databases.
+
+
+### Week 7
+
+What did I do last week?
+
+Djongo Spike, 
+
+What am I going to do this week?
+
+Attempted match between Django ORM and MongoDB.
+
+Are there any obstacles in the way ?
+
+Django ORM, for being having an opinionated framework be oriented towards SQL databases.
+
+### Week 8
+
+What did I do last week?
+
+Ditch Django ORM, Embrace Mongo. 
+
+What am I going to do this week?
+
+DB connection, Report interface, minimal help with frontend. Get Form to work. Last attempted match between Django and MongoDB. Deployment Model.
+
+Are there any obstacles in the way ?
+
+None.
+
+### Week 9
+
+What did I do last week?
+
+MongoDB connection, Report Form, help with the base.html report.html and visualization.html. 
+
+What am I going to do this week?
+
+Data and components diagrams. Get the ReportForm to work. Get the filtering from the QueryForm from visualizations into a mongo aggregation, done. Finished second delivery.
+
+Are there any obstacles in the way ?
+
+Time.
