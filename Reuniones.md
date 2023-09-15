@@ -77,6 +77,15 @@ This week I am going to start implementing the interface that was assigned to me
 Are there any obstacles in the way?
 little use of the required technologies
 
+### Week 8
+What did I do last week?
+Last week I was starting the visualization interface and looking for information for its implementation.
+What am I going to do this week?
+This week I will continue with the implementation of the visualization interface and I will look for more information on how the database works
+Are there any obstacles in the way?
+little use of the required technologies
+
+
 ## Jorge Alfredo Villarreal Márquez
 
 ### Week 2
