@@ -203,17 +203,17 @@ DB connection, Report interface, minimal help with frontend. Get Form to work. L
 
 Are there any obstacles in the way ?
 
-None.
+Integrating Forms and bootstrap html is weird. Data flow from mongo into django is clunky.
 
 ### Week 9
 
 What did I do last week?
 
-MongoDB connection, Report Form, help with the base.html report.html and visualization.html. 
+MongoDB connection, Report Form, help with the base.html report.html and visualization.html. Upload covid data into from datos.gov 
 
 What am I going to do this week?
 
-Data and components diagrams. Get the ReportForm to work. Get the filtering from the QueryForm from visualizations into a mongo aggregation, done. Finished second delivery.
+Data and components diagrams. Get the ReportForm to work. Get the filtering from the QueryForm from visualizations into a mongo aggregation, done. Finish second delivery.
 
 Are there any obstacles in the way ?
 
