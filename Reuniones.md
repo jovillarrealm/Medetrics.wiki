@@ -30,6 +30,38 @@ I'm going to edit the video, work on the speech, and assist with whatever is lef
 Are there any obstacles in the way ?
 At the moment, no.
 
+### Week 6
+What did I do last week?
+Last week we completed delivery 1 as a team, also start a reserch about the implementation fo the data base
+What am I going to do this week?
+This week i am going to start the mockups of "Reportes" and "Visualizacion".
+Are there any obstacles in the way?
+At the moment, no.
+
+### Week 7
+What did I do last week?
+Last week I made the mockups of "Reportes" and "Visualizacion", also made a proposal of "Inicio".
+What am I going to do this week?
+This week I am going to start implementing the interface that was assigned to me.
+Are there any obstacles in the way?
+get acquainted with django.
+
+### Week 8
+What did I do last week?
+Last week i acquainted with django, also started with the implementation of "Inicio".
+What am I going to do this week?
+This week I will continue with the implementation of "Inicio" interface and get to know better django.
+Are there any obstacles in the way?
+Dont understand well the conection with Atlas, i will work on that.
+
+### Week 9
+What did I do last week?
+I finish the implementation of "Inicio" also made progress with some diagrams for delivery 2.
+What am I going to do this week?
+This week im going to finish final details of the frontend for delivery 2, also going to work with team to finish delivery 2.
+Are there any obstacles in the way?
+Little confusions with the modeling of the diagrams.
+
 ## Katherine Benjumea Ortiz 
 
 ### Week 2
