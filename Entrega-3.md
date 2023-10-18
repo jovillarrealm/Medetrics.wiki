@@ -23,7 +23,7 @@
  
 ## **3. Repository** 
 
-A continuación están las librerías de python, que ya debe estar instalado y se pueden aislar en un .venv con el siguiente
+A continuación están las librerías de python, que ya deben estar instaladas y se pueden aislar en un .venv con el siguiente
 
 ### requirements.txt
 ```yaml
@@ -65,5 +65,12 @@ y basta con correr desde el directorio principal `python manage.py runserver` en
 View video [here]
 
 ## **5. Project management**
-Ver tracking semana a semana por miembro [aquí](https://github.com/jovillarrealm/Medetrics/wiki/Reuniones), y el sitio del proyecto [aquí](https://github.com/users/jovillarrealm/projects/1).
+
+### **5.1 backlog**
+Ver el sitio del proyecto [aquí](https://github.com/users/jovillarrealm/projects/1).
+
+### **5.2 weekly meetings**
+Ver tracking semana a semana por miembro [aquí](https://github.com/jovillarrealm/Medetrics/wiki/Reuniones)
+
+### **5.3 Retrospective**
 
