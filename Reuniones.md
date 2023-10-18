@@ -125,6 +125,12 @@ This week we are going to finish delivery 2, I am going to record the video that
 Are there any obstacles in the way?
 little time, a lot of work
 
+### Week 10
+
+### Week 11
+
+### Week 12
+
 ## Jorge Alfredo Villarreal Márquez
 
 ### Week 2
