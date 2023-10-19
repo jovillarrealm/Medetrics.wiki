@@ -74,20 +74,25 @@ At the moment no, i'm very satisfied with my team work.
 What did I do last week?
 We made the distribution of the task for delivery 3, i started with the disign for the database update.
 What am I going to do this week?
-This week i'm going to implement the database update and updating the html of "reportes"
+This week i'm going to implement the database update and updating the html of "reportes" also help with visualization charts.
 Are there any obstacles in the way?
 the future implementation of user collection so we can assing a report to a user.
 
 ### Week 12
 What did I do last week?
-I made the update of "reportes" and also data for database.
+I made the update of "reportes" and data for database also something of visualization charts.
 What am I going to do this week?
+Continue visualitation charts.
 Are there any obstacles in the way?
+Not an obstacle but i need to get better with Dataframes.
 
 ### Week 13
 What did I do last week?
+visualization charts.
 What am I going to do this week?
+Finish details for delivery 4 about documentation and the video, also keep improving charts.
 Are there any obstacles in the way?
+the creation of the visualization of data through.
 
 ## Katherine Benjumea Ortiz 
 
