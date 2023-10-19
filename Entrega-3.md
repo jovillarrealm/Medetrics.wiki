@@ -1,6 +1,7 @@
 ## **1. Architecture & Data**
 
 ### **1.1. Deployment Diagram** 
+![WhatsApp Image 2023-10-18 at 6 38 20 PM](https://github.com/jovillarrealm/Medetrics/assets/103373071/2e25e51d-abe4-4089-9062-b397b8b75c3c)
 
 
 ### **1.2. Component Diagram**
