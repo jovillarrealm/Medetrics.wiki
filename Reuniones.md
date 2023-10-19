@@ -90,7 +90,7 @@ Not an obstacle but i need to get better with Dataframes.
 What did I do last week?
 visualization charts.
 What am I going to do this week?
-Finish details for delivery 4 about documentation and the video, also keep improving charts.
+Finish details for delivery 3 about documentation and the video, also keep improving charts.
 Are there any obstacles in the way?
 the creation of the visualization of data through.
 
