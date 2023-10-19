@@ -62,6 +62,33 @@ This week im going to finish final details of the frontend for delivery 2, also 
 Are there any obstacles in the way?
 Little confusions with the modeling of the diagrams.
 
+### Week 10
+What did I do last week?
+Finish the details missing for delivery 2, with my team we finish and expose our work.
+What am I going to do this week?
+With my team we are going to start the distribution of task for the development of delivery 3.
+Are there any obstacles in the way?
+At the moment no, i'm very satisfied with my team work.
+
+### Week 11
+What did I do last week?
+We made the distribution of the task for delivery 3, i started with the disign for the database update.
+What am I going to do this week?
+This week i'm going to implement the database update and updating the html of "reportes"
+Are there any obstacles in the way?
+the future implementation of user collection so we can assing a report to a user.
+
+### Week 12
+What did I do last week?
+I made the update of "reportes" and also data for database.
+What am I going to do this week?
+Are there any obstacles in the way?
+
+### Week 13
+What did I do last week?
+What am I going to do this week?
+Are there any obstacles in the way?
+
 ## Katherine Benjumea Ortiz 
 
 ### Week 2
