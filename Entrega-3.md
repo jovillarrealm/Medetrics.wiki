@@ -1,7 +1,8 @@
 ## **1. Architecture & Data**
 
 ### **1.1. Deployment Diagram** 
-![image](https://github.com/jovillarrealm/Medetrics/assets/103373071/b0ae3290-12cf-4840-89f3-79edb143debb)
+![image](https://github.com/jovillarrealm/Medetrics/assets/103373071/746cf926-da36-45f4-a1d0-d02c68dc6630)
+
 
 
 ### **1.2. Component Diagram**
