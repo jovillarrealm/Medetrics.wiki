@@ -64,7 +64,7 @@ urllib3==2.0.5
 y basta con correr desde el directorio principal `python manage.py runserver` en windows o `python3 manage.py runserver` en ubuntu.
 
 ## **4. Video**
-View video [here]
+View video [here](https://youtu.be/8XEDmNI-EW4)
 
 ## **5. Project management**
 
