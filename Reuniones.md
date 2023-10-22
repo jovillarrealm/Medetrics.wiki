@@ -290,3 +290,63 @@ Data and components diagrams. Get the ReportForm to work. Get the filtering from
 Are there any obstacles in the way ?
 
 Time.
+
+### Week 10
+
+What did I do last week?
+
+Finish second delivery. Iron out some kinks.
+
+What am I going to do this week?
+
+Replan for the next delivery. Start work on getting the Socratica API to retrieve data from the covid data bank. Use an App Token to use this. Decide on libraries for plotting the data and getting a proper representation for the chosen libraries. 
+
+Are there any obstacles in the way ?
+
+Using the resulting json from the API to get the data was less straightforward than expected.
+
+### Week 11
+
+What did I do last week?
+
+Let pandas just handle the data solves the json problem, at least a DataFrame that can be used by plotting libraries is better than nothing.
+
+What am I going to do this week?
+
+See how to get th data from the API to plotly or matplotlib.
+
+Are there any obstacles in the way ?
+
+Pandas dtype choices are not going to be useful for plotting if everything is just going to end up being object. We also should be able to handle more than just this one COVID-19 databank. If we are going to really show anything it would be useful something that at least shows real data for Medellín.
+
+### Week 12
+
+What did I do last week?
+
+Not succed with tha handling of data
+
+What am I going to do this week?
+
+Try to resolve the data flow problem. Also try to start having visualizations. And have more diseases to show.
+
+Are there any obstacles in the way?
+
+Getting such a big system (and under so many extra considerations we had not foreseen) in time to not bottleneck the visualizations is a challenge but this week we had the time push through it. Also making a request to external services *every time* we get a request seems insane.
+
+### Week 13
+
+What did I do last week?
+
+Get some data from the meddata data banks and get at least 5 more diseases. We tried to get the data from an API but it resulting being very ugly and unnecesary. I ended up implementing a system that downloads the full dataset (as a csv since they are small enough, unlike the covid data that could be more than 1Gb). Also it should keep them up to date, but check in metadata if a given dataset was updated or not to reduce network usage (it is very important to be mindful of the resources of these external services, and reduce costs if there is a cloud deployment that would increase costs by downloading the same files over and over). Also since there is no naming conventions for columns, and panda's dtype choices are not useful, we would have to enter each dataset, hardcode names and datatypes for any column used for plotting. I would hate to have to do this, so tried avoid it by any means necessary. Instead, we are making use of pyarrow to build a pyarrow Table from the csvs and then turn it into a pandas dataframe. This allows us to benefit from the dtype parsing choices from pyarrow, which are much nicer. However, since this is a pretty expensive operation we also save the resulting Table or dataframe as a `.feather` file, which has very fast reads and keeps metadata about the types. This was nice enough that we ended up using it for the covid data as well (to cache the results and not overwhelm external services). All of this results in a system for managing datasets that has a low enough network footprint, and has very fast reads for getting the data to the plotting libraries. This was nice enough that we ended up using it for the covid data as well (to cache the results and not overwhelm external services).
+
+After that system was done, some refactorings to choose the function that makes the plots allowed us to make the visualizations in plotly for each disease very easily. This will allow to support a large number of diseases without a lot of hassle.
+
+Some visualizations and helper functions.
+
+What am I going to do this week?
+
+Help with 3rd deliverable.
+
+Are there any obstacles in the way ?
+
+Time.
