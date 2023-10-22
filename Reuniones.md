@@ -158,12 +158,36 @@ Are there any obstacles in the way?
 little time, a lot of work
 
 ### Week 10
+What did I do last week?
+Last week we finalized details for delivery 2
+What am I going to do this week?
+This week we are going to organize the tasks for pitch 3 and we are going to start doing them
+Are there any obstacles in the way?
+little knowledge with some tools that were going to be necessary for the third advance
 
 ### Week 11
+What did I do last week?
+we made some adjustments in delivery 2, we distributed some tasks to start delivery 3
+What am I going to do this week?
+This week we specified which external databases were going to be used, I began to look for information and understand the tools we were going to use for the third installment
+Are there any obstacles in the way?
+little knowledge and little time per load in other subjects.
 
 ### Week 12
+What did I do last week?
+Searching for resources for tool management, I started to look at some changes to make to the front of our page
+What am I going to do this week?
+This week I will be making the corresponding visualizations, after having the external databases working and integrated into our platform.
+Are there any obstacles in the way?
+little time, a lot of work
 
 ### Week 13
+What did I do last week?
+With my colleagues we began to review the front-end changes mentioned above and began to apply these changes to adjust and integrate the functionalities of our page. We also worked with live share so that everyone could be synchronized and avoid problems when each one made their respective commits. In these meetings that we had during the week we made progress in the visualization of the data of different diseases that were extracted from the medata database. We decided to use pyarrow so we could have the data in pandas for visualizations.
+What am I going to do this week?
+This week I will be finishing delivery 3 with my colleagues, finalizing the details of the new logo we created for the corporate image of our page and defining our slogan
+Are there any obstacles in the way?
+Little time
 
 ## Jorge Alfredo Villarreal Márquez
 
