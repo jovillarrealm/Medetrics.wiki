@@ -15,6 +15,29 @@ canva
 ### **3.2. Data Model**
 ![image](https://github.com/jovillarrealm/Medetrics/assets/103373071/c17f2c94-c446-43e3-a965-e4ac6385c8b9)
 
+Reports:
+* Reportid](int): Unique identification of the report.
+* ID(int): Is the identification variable to relate the report with a user.
+* Disease(String): Is the variable that identify the disease that the patient suffers.
+* Reportdate(Date): Date the report has made.
+* Place of diagnosis(String): This variable tell us where the report has made(hospital, house, medic center).
+* Diagnosis date(Date): Date of diagnosis.
+* Date of onset of symptoms (Date): Tell us when the symptoms started.
+* Patient sex(String): Give the option of female or male.
+* Patient age(int): Tell us the age of the patient.
+* Stratum: Social Stratum of the patient.
+* Municipality(String): Municipality where the patient is.
+* neighborhood(String): Neighborhood where the patient is.
+
+Users:
+* ID(int):Unique identification of the user.
+* Name(String): Name of the user.
+* Age(Int): Age of the user.
+* email(String): Email of the user used as login username.
+* password(String): Password of user account as a verification method.
+* RUPS(int): A variable that ensures that the user is a healthcare worker.
+
+
 
 ### **3.3. implementation Diagram**
 ![image](https://github.com/jovillarrealm/Medetrics/assets/74745343/8266c834-9a3b-47e1-9d2e-2eeb8295ab30)
