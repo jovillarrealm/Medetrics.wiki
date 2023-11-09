@@ -13,7 +13,8 @@ canva
 ![Diagramas e3 - Página 2](https://github.com/jovillarrealm/Medetrics/assets/88699002/86852069-8bac-48ed-af06-48a22b1a087d)
 
 ### **3.2. Data Model**
-![image](https://github.com/jovillarrealm/Medetrics/assets/74745343/83c48b4f-fce7-4d79-8f85-05084dc15125)
+![image](https://github.com/jovillarrealm/Medetrics/assets/103373071/c17f2c94-c446-43e3-a965-e4ac6385c8b9)
+
 
 ### **3.3. implementation Diagram**
 ![image](https://github.com/jovillarrealm/Medetrics/assets/74745343/8266c834-9a3b-47e1-9d2e-2eeb8295ab30)
