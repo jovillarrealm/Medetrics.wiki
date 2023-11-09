@@ -66,6 +66,7 @@ Notifications and Alerts for Critical Disease Conditions:
 
 * Customizable Data Visualization Tools for Users tools that empower users to personalize data visualization according to their specific needs.
 
+* Include a section about disease treatments and symptoms within the application.
 
  
 ## **6. Repository** 
