@@ -10,7 +10,7 @@ canva
 
 ### **3.1. Logic view**
 
-![Diagramas e3 - Página 2](https://github.com/jovillarrealm/Medetrics/assets/88699002/86852069-8bac-48ed-af06-48a22b1a087d)
+![Diagramas e4 - Página 2](https://github.com/jovillarrealm/Medetrics/assets/88699002/cf4a0e4a-e0a1-4cb0-9c36-9f82a69e4f53)
 
 ### **3.2. Data Model**
 ![image](https://github.com/jovillarrealm/Medetrics/assets/103373071/c17f2c94-c446-43e3-a965-e4ac6385c8b9)
