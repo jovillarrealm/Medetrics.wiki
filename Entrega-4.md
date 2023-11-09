@@ -29,7 +29,20 @@ tabla usuarios
 
 ## **5. Future work**
 
-texto
+To further enhance this app, functionalities such as:
+
+* Expanded Communication with External Databases broadening the communication with external databases to access a wider range of data for analysis and reporting purposes.
+Generating Predictive Statistics on Disease Progression:
+
+* Predictive analysis to anticipate and prepare for contingencies based on the evolving trends of diseases.
+Notifications and Alerts for Critical Disease Conditions:
+
+* Incorporating a system for notifying and alerting critical disease conditions to ensure timely actions.
+
+* Inclusion of Sources of Contagion for Reporting adding features to report and track sources of contagion for a more comprehensive understanding of disease spread.
+
+* Customizable Data Visualization Tools for Users tools that empower users to personalize data visualization according to their specific needs.
+
 
  
 ## **6. Repository** 
