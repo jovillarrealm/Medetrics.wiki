@@ -347,7 +347,7 @@ Pandas dtype choices are not going to be useful for plotting if everything is ju
 
 What did I do last week?
 
-Not succed with tha handling of data
+Not succeed with data handling
 
 What am I going to do this week?
 
@@ -374,3 +374,47 @@ Help with 3rd deliverable.
 Are there any obstacles in the way ?
 
 Time.
+
+### Week 14
+
+What did I do last week?
+
+Debugging and code cleanup.
+
+What am I going to do this week?
+
+Attempt to run the project with a recommended server for django to prepare for deployment.
+
+Are there any obstacles in the way?
+
+Django recognizes directories between Windows and Linux differently. So deployment will suffer because of this.
+
+### Week 15
+
+What did I do last week?
+
+Fix naming conventions in github to allow platform differences to not affect deployment
+
+What am I going to do this week?
+
+Finish django deployment checklist. Advance maps and work with statsmodels.
+
+Are there any obstacles in the way?
+
+It is difficult to see how to use the data and plug it with which things in statmodels to have some sort of analytics.
+
+
+### Week 16
+
+What did I do last week?
+
+Fail with analytics advances. Deployment is good.
+
+What am I going to do this week?
+
+
+
+Are there any obstacles in the way?
+
+
+
