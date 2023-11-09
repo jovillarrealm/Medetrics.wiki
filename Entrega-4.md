@@ -10,8 +10,7 @@ canva
 
 ### **3.1. Logic view**
 
-diagrama de clases
-
+![Diagramas e3 - Página 2](https://github.com/jovillarrealm/Medetrics/assets/88699002/86852069-8bac-48ed-af06-48a22b1a087d)
 
 ### **3.2. Data Model**
 ![image](https://github.com/jovillarrealm/Medetrics/assets/74745343/83c48b4f-fce7-4d79-8f85-05084dc15125)
@@ -34,7 +33,7 @@ texto
  
 ## **6. Repository** 
 
-A continuación están las librerías de python, que ya deben estar instaladas y se pueden aislar en un .venv con el siguiente
+A continuación están las librerías en un requirements.txt
 
 ### requirements.txt
 ```yaml
@@ -54,6 +53,7 @@ idna==3.4
 numpy==1.26.0
 packaging==23.2
 pandas==2.1.1
+patsy==0.5.3
 Pillow==10.0.0
 plotly==5.17.0
 pyarrow==13.0.0
@@ -62,10 +62,12 @@ pyproj==3.6.1
 python-dateutil==2.8.2
 pytz==2023.3.post1
 requests==2.31.0
+scipy==1.11.3
 shapely==2.0.1
 six==1.16.0
 sodapy==2.2.0
 sqlparse==0.4.4
+statsmodels==0.14.0
 tenacity==8.2.3
 tzdata==2023.3
 urllib3==2.0.5
@@ -80,7 +82,7 @@ View video [here](https://youtu.be/8XEDmNI-EW4)
 ### **8.1 backlog**
 Ver el sitio del proyecto [aquí](https://github.com/users/jovillarrealm/projects/1).
 
-### **8.2 weekly meetings**
+### **8.2 Weekly meetings**
 Ver tracking semana a semana por miembro [aquí](https://github.com/jovillarrealm/Medetrics/wiki/Reuniones)
 
 ### **8.3 Retrospective**
