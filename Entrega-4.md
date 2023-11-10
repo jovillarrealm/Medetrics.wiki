@@ -4,7 +4,7 @@ tabla
 
 ## **2. Poster**
 
-canva
+![image](https://github.com/jovillarrealm/Medetrics/assets/74745343/2f5cb36f-e905-4690-8317-dbf994bd7616)
 
 ## **3. System design**
 
