@@ -15,6 +15,7 @@ canva
 ### **3.2. Data Model**
 ![image](https://github.com/jovillarrealm/Medetrics/assets/103373071/c17f2c94-c446-43e3-a965-e4ac6385c8b9)
 
+#### **3.2.1 Data Dictionary**
 Reports:
 * Reportid](int): Unique identification of the report.
 * ID(int): Is the identification variable to relate the report with a user.
