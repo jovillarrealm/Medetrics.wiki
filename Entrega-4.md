@@ -1,6 +1,8 @@
 ## **1. Project requirements**
 
-tabla
+![image](https://github.com/jovillarrealm/Medetrics/assets/74745343/e15dfb10-29e1-4a39-a4a8-40cfb0ac2a9b)
+![image](https://github.com/jovillarrealm/Medetrics/assets/74745343/8c4f463a-f7a5-4f6f-834d-4fc9e5409116)
+
 
 ## **2. Poster**
 
