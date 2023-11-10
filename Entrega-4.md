@@ -49,7 +49,8 @@ Users:
 
 ## **4. Usability analysis**
 
-tabla usuarios
+![image](https://github.com/jovillarrealm/Medetrics/assets/103373071/dced8710-f3e3-4bce-ba95-8237a449ffee)
+
 
 ## **5. Future work**
 
