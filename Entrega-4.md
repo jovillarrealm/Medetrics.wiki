@@ -13,7 +13,8 @@ canva
 ![Diagramas e4 - Página 2](https://github.com/jovillarrealm/Medetrics/assets/88699002/e9ab482c-bbd1-4456-a7ec-bcf4d622ffc8)
 
 ### **3.2. Data Model**
-![image](https://github.com/jovillarrealm/Medetrics/assets/103373071/c17f2c94-c446-43e3-a965-e4ac6385c8b9)
+![image](https://github.com/jovillarrealm/Medetrics/assets/103373071/36ed58f1-70c6-4ace-bea2-fa6ecbb324b8)
+
 
 #### **3.2.1 Data Dictionary**
 Reports:
