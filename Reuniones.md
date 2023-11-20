@@ -94,6 +94,29 @@ Finish details for delivery 3 about documentation and the video, also keep impro
 Are there any obstacles in the way?
 the creation of the visualization of data through.
 
+### Week 14
+What did I do last week?
+Finish details for delivery 3 about documentation and the video.
+What am I going to do this week?
+Help my team meates with reserch of new requeriments.
+Are there any obstacles in the way?
+There are not so much documentation about login with mongo.
+
+### Week 15
+What did I do last week?
+Help my team meates with reserch of new requeriments, also start with implementation of login with mongo.
+What am I going to do this week?
+Make the login and register.
+Are there any obstacles in the way?
+Linking collections with mongo.
+
+### Week 16
+What did I do last week?
+I got login and register finished it just need stetic details.
+What am I going to do this week?
+im going to finish the details of login and register.
+Are there any obstacles in the way?
+
 ## Katherine Benjumea Ortiz 
 
 ### Week 2
